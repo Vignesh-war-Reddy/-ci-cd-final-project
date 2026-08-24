@@ -1,8 +1,9 @@
-# CI/CD Tools and Practices Final Project
+# CI/CD Tools and Practices Final Project Template
 
 ## Project name
 ci-cd-final-project
 
+**Repository:** https://github.com/Vignesh-war-Reddy/ci-cd-final-project
 ## Overview
 This project is the final assignment for the **Continuous Integration and Continuous Delivery (CI/CD)** course.
 The goal is to build a complete CI/CD workflow for a Python microservice that provides a RESTful API for managing counters.
