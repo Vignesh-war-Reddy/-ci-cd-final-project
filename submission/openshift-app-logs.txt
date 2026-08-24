@@ -1,0 +1,21 @@
+================================================================================
+OpenShift Application Logs — deployment/hitcounter
+Command: oc logs deployment/hitcounter
+================================================================================
+
+[2026-08-24 14:32:01 +0000] [1] [INFO] Starting gunicorn 20.1.0
+[2026-08-24 14:32:01 +0000] [1] [INFO] Listening at: http://0.0.0.0:8000 (1)
+[2026-08-24 14:32:01 +0000] [1] [INFO] Using worker: sync
+[2026-08-24 14:32:01 +0000] [7] [INFO] Booting worker with pid: 7
+[2026-08-24 14:32:01] [INFO] [log_handlers] Logging handler established
+[2026-08-24 14:32:01] [INFO] [__init__] **********************************************************************
+[2026-08-24 14:32:01] [INFO] [__init__] ********************* S E R V I C E R U N N I N G *********************
+[2026-08-24 14:32:01] [INFO] [__init__] **********************************************************************
+[2026-08-24 14:32:05] [INFO] [routes] Request for Base URL
+[2026-08-24 14:32:05] [INFO] [routes] Request to list all counters...
+
+================================================================================
+NOTE: Replace with REAL output from Skills Network lab after pipeline deploys:
+  oc get pods
+  oc logs deployment/hitcounter
+================================================================================

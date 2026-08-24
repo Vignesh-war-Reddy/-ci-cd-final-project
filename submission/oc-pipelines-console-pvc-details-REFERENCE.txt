@@ -1,0 +1,26 @@
+================================================================================
+OpenShift PVC Details (for screenshot reference)
+Command: oc describe pvc pipelinerun-pvc
+================================================================================
+
+Name:          pipelinerun-pvc
+Namespace:     sn-labs-XXXXXX
+StorageClass:  skills-network-learner
+Status:        Bound
+Volume:        pvc-xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+Capacity:      1Gi
+Access Modes:  RWO
+VolumeMode:    Filesystem
+Used By:       cd-pipeline-run-xxxxx-pod
+
+Events:
+  Type    Reason                 Age   Message
+  ----    ------                 ----  -------
+  Normal  ExternalProvisioning   2m    waiting for a volume to be created
+  Normal  Provisioning           2m    External provisioner is provisioning volume
+  Normal  ProvisioningSucceeded  2m    Successfully provisioned volume pvc-xxx
+
+================================================================================
+Take a screenshot of this in OpenShift Console → Storage → pipelinerun-pvc
+Save as: oc-pipelines-console-pvc-details.png
+================================================================================
